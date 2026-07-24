@@ -1,0 +1,84 @@
+.registrations-container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+  color: white;
+}
+
+.back-btn {
+  background: #374151;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-bottom: 20px;
+  transition: 0.3s;
+}
+
+.back-btn:hover {
+  background: #4b5563;
+}
+
+.registrations-container h1 {
+  margin-bottom: 20px;
+  color: #60a5fa;
+}
+
+.event-summary {
+  background: #1f2937;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 30px;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.event-summary p {
+  margin: 8px 0;
+  font-size: 16px;
+}
+
+.registrations-container h2 {
+  margin-bottom: 20px;
+}
+
+.registration-card {
+  background: #1f2937;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+}
+
+.registration-card h3 {
+  color: #60a5fa;
+  margin-bottom: 10px;
+}
+
+.registration-card p {
+  margin: 6px 0;
+  color: #d1d5db;
+}
+
+.loading {
+  text-align: center;
+  margin-top: 50px;
+  color: white;
+}
+
+@media (max-width: 768px) {
+  .event-summary {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .registrations-container {
+    padding: 15px;
+  }
+
+  .registration-card {
+    padding: 15px;
+  }
+}

@@ -1,0 +1,269 @@
+.ticket-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.75);
+  backdrop-filter: blur(6px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.ticket-modal {
+  width: 760px;
+  max-width: 95%;
+  background: #f3f4f6;
+  color: #1f2937;
+  border-radius: 18px;
+  overflow: hidden;
+  position: relative;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.35);
+}
+
+.ticket-header {
+  background: #111827;
+  color: white;
+  padding: 18px;
+  text-align: center;
+}
+
+.ticket-header h2 {
+  margin: 0;
+  letter-spacing: 2px;
+}
+
+.ticket-banner {
+  width: 100%;
+  height: 170px;
+  object-fit: cover;
+}
+
+.ticket-body {
+  display: flex;
+  padding: 30px;
+  gap: 25px;
+}
+
+.ticket-left {
+  flex: 2;
+}
+
+.ticket-left h1 {
+  margin-bottom: 20px;
+  font-size: 26px;
+}
+
+.ticket-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.ticket-icon {
+  color: #2563eb;
+}
+
+.ticket-info-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin-top: 25px;
+}
+
+.ticket-user strong {
+  display: block;
+  margin-bottom: 6px;
+  color: #6b7280;
+}
+
+.ticket-user p {
+  margin: 0;
+  font-weight: 600;
+}
+
+.ticket-divider {
+  width: 1px;
+  background: #d1d5db;
+}
+
+.ticket-right {
+  width: 220px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.qr-box {
+  background: white;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+.scan-text {
+  margin-top: 15px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #374151;
+  font-weight: 600;
+}
+
+.print-btn {
+  margin-top: 25px;
+  padding: 12px 22px;
+  border: none;
+  border-radius: 10px;
+  background: #111827;
+  color: white;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.print-btn:hover {
+  background: #1f2937;
+}
+
+.close-btn {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  width: 38px;
+  height: 38px;
+  border: none;
+  border-radius: 50%;
+  background: rgba(0, 0, 0, 0.6);
+  color: white;
+  cursor: pointer;
+}
+
+.close-btn:hover {
+  background: #ef4444;
+}
+@media (max-width: 768px) {
+
+  .ticket-body {
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+  }
+
+  .ticket-divider {
+    display: none;
+  }
+
+  .ticket-info-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .ticket-left,
+  .ticket-right {
+    width: 100%;
+    text-align: center;
+  }
+
+  .ticket-item {
+    justify-content: center;
+  }
+
+  .ticket-banner {
+    height: 150px;
+  }
+
+  .ticket-left h1 {
+    font-size: 24px;
+  }
+
+  .qr-box svg {
+    width: 140px;
+    height: 140px;
+  }
+}
+
+
+@media print {
+
+  @page {
+    size: A4 portrait;
+    margin: 12mm;
+  }
+
+  body * {
+    visibility: hidden;
+  }
+
+  .ticket-overlay,
+  .ticket-overlay * {
+    visibility: visible;
+  }
+
+  .ticket-overlay {
+    position: fixed !important;
+    inset: 0;
+    background: white !important;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .ticket-modal {
+    width: 760px !important;
+    max-width: 760px !important;
+    box-shadow: none;
+    border-radius: 18px;
+    margin: auto;
+    page-break-inside: avoid;
+  }
+
+  .ticket-body {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: stretch !important;
+    gap: 25px;
+  }
+
+  .ticket-left {
+    flex: 2 !important;
+    width: auto !important;
+    text-align: left !important;
+  }
+
+  .ticket-right {
+    width: 220px !important;
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: center !important;
+    align-items: center !important;
+    text-align: center !important;
+  }
+
+  .ticket-divider {
+    display: block !important;
+    width: 1px;
+    background: #d1d5db;
+  }
+
+  .ticket-item {
+    justify-content: flex-start !important;
+  }
+
+  .ticket-info-grid {
+    display: grid !important;
+    grid-template-columns: 1fr 1fr !important;
+    gap: 20px;
+  }
+
+  .close-btn,
+  .print-btn {
+    display: none !important;
+  }
+
+  .ticket-overlay {
+    backdrop-filter: none !important;
+  }
+}

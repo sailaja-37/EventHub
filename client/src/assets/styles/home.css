@@ -1,0 +1,131 @@
+.hero {
+    width: 92%;
+    height: 260px;
+    margin: 18px auto;
+}
+
+.hero-image {
+    width: 100%;
+    height: 100%;
+    border-radius: 12px;
+    object-fit: cover;
+}
+
+
+
+.search-container {
+    width: 92%;
+    margin: 15px auto 10px;
+}
+
+.search-input {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    outline: none;
+    background: #1f1f1f;
+    color: white;
+    font-size: 15px;
+}
+
+
+
+.events-section {
+    width: 92%;
+    margin: 12px auto;
+}
+
+.events-section h2 {
+    margin-bottom: 8px;
+    font-size: 26px;
+}
+
+.no-events {
+    margin-top: 15px;
+    color: #b0b0b0;
+    text-align: center;
+    padding: 40px;
+    background: #1f1f1f;
+    border-radius: 12px;
+}
+
+
+
+.events-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, 280px);
+    gap: 20px;
+    justify-content: start;
+}
+
+
+.event-card {
+    width: 280px;
+    background: #252525;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid #333;
+    transition: 0.3s ease;
+}
+
+.event-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+}
+
+.event-image {
+    width: 100%;
+    height: 110px;
+    overflow: hidden;
+}
+
+.event-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.event-content {
+    padding: 9px;
+}
+
+.event-content h3 {
+    color: white;
+    margin-bottom: 8px;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.event-meta {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    color: #d1d5db;
+    margin-bottom: 15px;
+    font-size: 14px;
+}
+
+.icon {
+    color: #3b82f6;
+    font-size: 14px;
+}
+
+.details-btn {
+    width: 100%;
+    margin-top: 2px;
+    padding: 8px;
+    border: none;
+    border-radius: 8px;
+    background: #2563eb;
+    color: white;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.details-btn:hover {
+    background: #1d4ed8;
+}
+

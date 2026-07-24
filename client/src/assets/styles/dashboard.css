@@ -1,0 +1,399 @@
+.dashboard-container {
+    width: 92%;
+    margin: 30px auto;
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
+}
+
+
+
+.create-event,
+.my-events {
+    flex: 1;
+    background: #1f1f1f;
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.25);
+}
+
+.create-event h2,
+.my-events h2 {
+    margin-bottom: 24px;
+    font-size: 28px;
+    color: #ffffff;
+}
+
+.create-event input,
+.create-event textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    background: #2b2b2b;
+    border: 1px solid #3f3f46;
+    border-radius: 8px;
+    color: #ffffff;
+    font-size: 15px;
+    box-sizing: border-box;
+}
+
+.create-event input:focus,
+.create-event textarea:focus {
+    outline: none;
+    border-color: #3b82f6;
+}
+
+.create-event textarea {
+    height: 100px;
+    resize: none;
+}
+
+.create-event button {
+    width: 100%;
+    padding: 13px;
+    border: none;
+    border-radius: 8px;
+    background: #3b82f6;
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.create-event button:hover {
+    background: #2563eb;
+}
+
+
+
+.dashboard-event-card {
+    background: #2b2b2b;
+    border: 1px solid #3f3f46;
+    border-radius: 14px;
+    padding: 22px;
+    margin-bottom: 20px;
+    transition: 0.3s;
+}
+
+.dashboard-event-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 22px rgba(0, 0, 0, 0.35);
+}
+
+.event-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.event-header h3 {
+    margin: 0;
+    font-size: 24px;
+    color: white;
+    font-weight: 700;
+}
+
+
+.status-badge {
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.status-badge.approved {
+    background: #14532d;
+    color: #22c55e;
+}
+
+.status-badge.pending {
+    background: #78350f;
+    color: #facc15;
+}
+
+.status-badge.rejected {
+    background: #7f1d1d;
+    color: #ef4444;
+}
+
+
+
+.event-info {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px 40px;
+    margin: 22px 0;
+}
+
+.event-info-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    color: #f3f4f6;
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+.info-icon {
+    color: #60a5fa;
+    font-size: 16px;
+    margin-top: 3px;
+    flex-shrink: 0;
+}
+
+
+
+.dashboard-buttons {
+    display: flex;
+    gap: 12px;
+}
+
+.view-btn,
+.edit-btn,
+.delete-btn {
+    flex: 1;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+/* View Registrations */
+
+.view-btn {
+    background: #4f8ef7;
+    color: white;
+}
+
+.view-btn:hover {
+    background: #3b82f6;
+    transform: translateY(-2px);
+}
+
+/* Edit */
+
+.edit-btn {
+    background: #eab308;
+    color: #111827;
+}
+
+.edit-btn:hover:not(:disabled) {
+    background: #ca8a04;
+    transform: translateY(-2px);
+}
+
+.edit-btn:disabled {
+    background: #6b7280;
+    color: #d1d5db;
+    cursor: not-allowed;
+    opacity: 0.8;
+}
+
+/* Delete */
+
+.delete-btn {
+    background: #f87171;
+    color: white;
+}
+
+.delete-btn:hover {
+    background: #ef4444;
+    transform: translateY(-2px);
+}
+
+
+.admin-page {
+    width: 100%;
+}
+
+.admin-page .dashboard-event-card {
+    max-width: 700px;
+    width: 100%;
+    margin: 25px auto;
+}
+
+.admin-title {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #ffffff;
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.title-icon {
+    color: #60a5fa;
+    font-size: 20px;
+}
+
+.admin-info {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin-bottom: 20px;
+}
+
+.admin-info-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #f3f4f6;
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+.admin-divider {
+    border: none;
+    border-top: 1px solid #3f3f46;
+    margin: 20px 0;
+}
+
+
+
+.admin-page {
+    width: 100%;
+    max-width: 850px;
+}
+
+.admin-page h2 {
+    margin-bottom: 25px;
+}
+
+.admin-page .dashboard-event-card {
+    width: 100%;
+    margin: 25px 0;
+}
+
+.admin-title {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #ffffff;
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.title-icon {
+    color: #60a5fa;
+    font-size: 20px;
+}
+
+.admin-info {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin-bottom: 20px;
+}
+
+.admin-info-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #f3f4f6;
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+.admin-divider {
+    border: none;
+    border-top: 1px solid #3f3f46;
+    margin: 20px 0;
+}
+
+
+
+.action-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 14px;
+    margin-top: 20px;
+}
+
+.approve-btn,
+.reject-btn {
+    min-width: 130px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+.approve-btn {
+    background: #22c55e;
+    color: white;
+}
+
+.approve-btn:hover {
+    background: #16a34a;
+    transform: translateY(-2px);
+}
+
+.reject-btn {
+    background: #f87171;
+    color: white;
+}
+
+.reject-btn:hover {
+    background: #ef4444;
+    transform: translateY(-2px);
+}
+
+
+
+@media (max-width: 900px) {
+
+    .dashboard-container {
+        flex-direction: column;
+    }
+
+    .dashboard-buttons {
+        flex-direction: column;
+    }
+
+    .event-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .event-header h3 {
+        font-size: 22px;
+    }
+
+    .event-info {
+        grid-template-columns: 1fr;
+    }
+
+    .event-info-item,
+    .admin-info-item {
+        font-size: 14px;
+    }
+
+    .action-buttons {
+        flex-direction: column;
+    }
+
+    .approve-btn,
+    .reject-btn {
+        width: 100%;
+    }
+
+    .admin-page {
+        max-width: 100%;
+    }
+
+    .admin-page .dashboard-event-card {
+        width: 100%;
+        margin: 20px 0;
+    }
+}
