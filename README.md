@@ -12,20 +12,6 @@ A Full Stack Event Management System built using the MERN Stack.
 
 ---
 
-<details>
-<summary><strong>📑 Table of Contents</strong></summary>
-
-- 💡 Problem Statement
-- ✅ Proposed Solution
-- 🔧 Tech Stack
-- ✨ Features
-- 🔄 Workflow
-- 📦 Local Setup
-
-</details>
-
----
-
 # 💡 Problem Statement
 
 Managing events manually can be difficult and time-consuming. Handling registrations, participant details, and event approvals often requires multiple tools or manual work. EventHub brings everything together on a single platform to simplify the entire event management process.
